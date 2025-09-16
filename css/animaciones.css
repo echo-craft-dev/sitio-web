@@ -1,0 +1,506 @@
+/* ===================================
+   SISTEMA DE ANIMACIONES TAILORTECH
+   Efectos visuales y micro-interacciones
+   =================================== */
+
+/* Keyframes para Animaciones Principales */
+
+/* Animación de Gradiente Flotante para el Fondo */
+@keyframes gradienteFlotante {
+    0% {
+        background: 
+            radial-gradient(circle at 20% 50%, rgba(139, 92, 246, 0.15) 0%, transparent 50%),
+            radial-gradient(circle at 80% 20%, rgba(59, 130, 246, 0.1) 0%, transparent 50%),
+            radial-gradient(circle at 40% 80%, rgba(16, 185, 129, 0.08) 0%, transparent 50%),
+            var(--fondo-principal);
+    }
+    
+    100% {
+        background: 
+            radial-gradient(circle at 30% 40%, rgba(139, 92, 246, 0.2) 0%, transparent 50%),
+            radial-gradient(circle at 70% 60%, rgba(59, 130, 246, 0.15) 0%, transparent 50%),
+            radial-gradient(circle at 60% 30%, rgba(16, 185, 129, 0.12) 0%, transparent 50%),
+            var(--fondo-principal);
+    }
+}
+
+/* Animación de Flotación para Tarjetas */
+@keyframes flotacion {
+    0% {
+        transform: translateY(0px) rotate(0deg);
+    }
+    
+    100% {
+        transform: translateY(-8px) rotate(1deg);
+    }
+}
+
+/* Animaciones de Entrada */
+@keyframes entradaDesdeAbajo {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes entradaConEscala {
+    from {
+        opacity: 0;
+        transform: scale(0.9) translateY(20px);
+    }
+    
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+@keyframes entradaDesdeIzquierda {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+    
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes entradaDesdeDerecha {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+    
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Animación de Shimmer para Estados de Carga */
+@keyframes shimmer {
+    0% {
+        background-position: -200% 0;
+    }
+    
+    100% {
+        background-position: 200% 0;
+    }
+}
+
+/* Animación de Pulso para Elementos Destacados */
+@keyframes pulso {
+    0%, 100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+    
+    50% {
+        transform: scale(1.05);
+        opacity: 0.8;
+    }
+}
+
+/* Animación de Respiración para Elementos Sutiles */
+@keyframes respiracion {
+    0%, 100% {
+        opacity: 0.6;
+    }
+    
+    50% {
+        opacity: 1;
+    }
+}
+
+/* Animación de Ondas para Efectos de Fondo */
+@keyframes ondas {
+    0% {
+        transform: rotate(0deg) scale(1);
+    }
+    
+    33% {
+        transform: rotate(120deg) scale(1.1);
+    }
+    
+    66% {
+        transform: rotate(240deg) scale(0.9);
+    }
+    
+    100% {
+        transform: rotate(360deg) scale(1);
+    }
+}
+
+/* Animación de Brillo para Botones */
+@keyframes brilloBoton {
+    0% {
+        box-shadow: 
+            0 4px 12px rgba(139, 92, 246, 0.3),
+            0 0 0 1px rgba(255, 255, 255, 0.1);
+    }
+    
+    50% {
+        box-shadow: 
+            0 8px 25px rgba(139, 92, 246, 0.5),
+            0 0 0 1px rgba(255, 255, 255, 0.2),
+            0 0 20px rgba(139, 92, 246, 0.3);
+    }
+    
+    100% {
+        box-shadow: 
+            0 4px 12px rgba(139, 92, 246, 0.3),
+            0 0 0 1px rgba(255, 255, 255, 0.1);
+    }
+}
+
+/* Clases de Animación para Aplicar a Elementos */
+
+/* Animaciones de Entrada */
+.animacion-entrada {
+    animation: entradaDesdeAbajo 0.6s var(--transicion-cubica);
+    animation-fill-mode: both;
+}
+
+.animacion-entrada-delay-1 {
+    animation: entradaDesdeAbajo 0.6s var(--transicion-cubica);
+    animation-delay: 0.2s;
+    animation-fill-mode: both;
+}
+
+.animacion-entrada-delay-2 {
+    animation: entradaDesdeAbajo 0.6s var(--transicion-cubica);
+    animation-delay: 0.4s;
+    animation-fill-mode: both;
+}
+
+.animacion-entrada-delay-3 {
+    animation: entradaConEscala 0.8s var(--transicion-cubica);
+    animation-delay: 0.6s;
+    animation-fill-mode: both;
+}
+
+.animacion-entrada-delay-4 {
+    animation: entradaConEscala 0.8s var(--transicion-cubica);
+    animation-delay: 0.8s;
+    animation-fill-mode: both;
+}
+
+.animacion-entrada-delay-5 {
+    animation: entradaConEscala 0.8s var(--transicion-cubica);
+    animation-delay: 1.0s;
+    animation-fill-mode: both;
+}
+
+/* Animaciones de Hover y Interacción */
+.efecto-hover-elevacion {
+    transition: all var(--transicion-normal);
+}
+
+.efecto-hover-elevacion:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+}
+
+.efecto-hover-brillo {
+    transition: all var(--transicion-normal);
+    position: relative;
+    overflow: hidden;
+}
+
+.efecto-hover-brillo:hover {
+    animation: brilloBoton 2s ease-in-out;
+}
+
+.efecto-hover-inclinacion {
+    transition: transform var(--transicion-normal);
+}
+
+.efecto-hover-inclinacion:hover {
+    transform: rotate(2deg) scale(1.05);
+}
+
+/* Animaciones de Carga */
+.cargando-shimmer {
+    background: linear-gradient(
+        90deg,
+        rgba(139, 92, 246, 0.1) 0%,
+        rgba(139, 92, 246, 0.3) 50%,
+        rgba(139, 92, 246, 0.1) 100%
+    );
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+}
+
+.cargando-pulso {
+    animation: pulso 2s ease-in-out infinite;
+}
+
+/* Animaciones de Estado */
+.estado-activo {
+    animation: respiracion 3s ease-in-out infinite;
+}
+
+.estado-destacado {
+    position: relative;
+}
+
+.estado-destacado::before {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    background: linear-gradient(45deg, var(--purpura-principal), var(--azul-acento), var(--verde-acento), var(--purpura-principal));
+    border-radius: inherit;
+    z-index: -1;
+    animation: ondas 8s linear infinite;
+    opacity: 0.7;
+}
+
+/* Animaciones de Elementos Flotantes */
+.elemento-flotante {
+    animation: flotacion 4s ease-in-out infinite alternate;
+}
+
+.elemento-flotante-lento {
+    animation: flotacion 8s ease-in-out infinite alternate;
+}
+
+.elemento-flotante-rapido {
+    animation: flotacion 2s ease-in-out infinite alternate;
+}
+
+/* Efectos de Desvanecimiento */
+.desvanecer-entrada {
+    opacity: 0;
+    transition: opacity var(--transicion-lenta);
+}
+
+.desvanecer-entrada.visible {
+    opacity: 1;
+}
+
+.desvanecer-salida {
+    opacity: 1;
+    transition: opacity var(--transicion-lenta);
+}
+
+.desvanecer-salida.oculto {
+    opacity: 0;
+}
+
+/* Animaciones de Texto */
+.texto-typewriter {
+    overflow: hidden;
+    border-right: 2px solid var(--purpura-principal);
+    white-space: nowrap;
+    animation: typewriter 3s steps(40) 1s both, parpadeo 0.75s step-end infinite;
+}
+
+@keyframes typewriter {
+    from {
+        width: 0;
+    }
+    
+    to {
+        width: 100%;
+    }
+}
+
+@keyframes parpadeo {
+    0%, 50% {
+        border-color: var(--purpura-principal);
+    }
+    
+    51%, 100% {
+        border-color: transparent;
+    }
+}
+
+/* Animaciones de Fondo Dinámico */
+.fondo-particulas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.particula {
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    background: var(--purpura-principal);
+    border-radius: 50%;
+    animation: flotacionParticula 20s linear infinite;
+    opacity: 0.3;
+}
+
+@keyframes flotacionParticula {
+    0% {
+        transform: translateY(100vh) translateX(0);
+        opacity: 0;
+    }
+    
+    10% {
+        opacity: 0.3;
+    }
+    
+    90% {
+        opacity: 0.3;
+    }
+    
+    100% {
+        transform: translateY(-10vh) translateX(100px);
+        opacity: 0;
+    }
+}
+
+/* Efectos de Scroll */
+.efecto-scroll-parallax {
+    transform: translateY(0);
+    transition: transform 0.1s ease-out;
+}
+
+/* Animaciones de Elementos de UI */
+.notification-slide-in {
+    animation: entradaDesdeDerecha 0.3s ease-out;
+}
+
+.notification-slide-out {
+    animation: entradaDesdeDerecha 0.3s ease-out reverse;
+}
+
+.modal-fade-in {
+    animation: entradaConEscala 0.4s var(--transicion-cubica);
+}
+
+.modal-fade-out {
+    animation: entradaConEscala 0.4s var(--transicion-cubica) reverse;
+}
+
+/* Animaciones de Loading States */
+.loading-dots {
+    display: inline-flex;
+    gap: 4px;
+}
+
+.loading-dots span {
+    width: 8px;
+    height: 8px;
+    background: var(--purpura-principal);
+    border-radius: 50%;
+    animation: loadingDots 1.4s ease-in-out infinite both;
+}
+
+.loading-dots span:nth-child(1) { animation-delay: -0.32s; }
+.loading-dots span:nth-child(2) { animation-delay: -0.16s; }
+
+@keyframes loadingDots {
+    0%, 80%, 100% {
+        transform: scale(0);
+        opacity: 0.5;
+    }
+    
+    40% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* Spinner de Carga */
+.loading-spinner {
+    width: 40px;
+    height: 40px;
+    border: 3px solid var(--borde-sutil);
+    border-top: 3px solid var(--purpura-principal);
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Utilidades de Animación */
+.pausar-animacion {
+    animation-play-state: paused !important;
+}
+
+.reanudar-animacion {
+    animation-play-state: running !important;
+}
+
+.sin-animacion {
+    animation: none !important;
+    transition: none !important;
+}
+
+/* Media Queries para Animaciones Responsivas */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+@media (max-width: 768px) {
+    /* Animaciones más suaves en móviles */
+    .animacion-entrada,
+    .animacion-entrada-delay-1,
+    .animacion-entrada-delay-2,
+    .animacion-entrada-delay-3,
+    .animacion-entrada-delay-4,
+    .animacion-entrada-delay-5 {
+        animation-duration: 0.4s;
+    }
+    
+    .efecto-hover-elevacion:hover {
+        transform: translateY(-3px) scale(1.01);
+    }
+    
+    .elemento-flotante,
+    .elemento-flotante-lento,
+    .elemento-flotante-rapido {
+        animation-duration: 6s;
+    }
+}
+
+/* Configuración de Performance para Animaciones */
+.acelerar-hardware {
+    transform: translate3d(0, 0, 0);
+    backface-visibility: hidden;
+    perspective: 1000px;
+}
+
+.optimizar-animacion {
+    will-change: transform, opacity;
+}
+
+/* Estados de Animación Global */
+body.animaciones-deshabilitadas * {
+    animation: none !important;
+    transition: none !important;
+}
+
+body.modo-alto-contraste .efecto-hover-brillo {
+    animation: none;
+}
+
+body.modo-alto-contraste .elemento-flotante {
+    animation: none;
+}

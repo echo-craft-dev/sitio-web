@@ -1,0 +1,97 @@
+# Configuración de Netlify para TailorTech
+# Archivo de configuración para el despliegue del sitio web
+
+[build]
+  # Directorio base del sitio
+  publish = "."
+  
+  # Comando de construcción (no necesario para sitios HTML estáticos)
+  command = "echo 'Sitio TailorTech listo para desplegar'"
+
+[build.environment]
+  # Variables de entorno para el proceso de construcción
+  NODE_VERSION = "18"
+
+# Configuración de redirecciones y reescritura de URLs
+[[redirects]]
+  # Redireccionar la raíz del sitio a inicio.html
+  from = "/"
+  to = "/inicio.html"
+  status = 200
+
+[[redirects]]
+  # Redireccionar index.html a inicio.html por si acaso
+  from = "/index.html"
+  to = "/inicio.html"
+  status = 301
+
+[[redirects]]
+  # Manejar rutas que no existen (404)
+  from = "/*"
+  to = "/inicio.html"
+  status = 404
+
+# Configuración de headers de seguridad y rendimiento
+[[headers]]
+  for = "/*"
+  [headers.values]
+    # Seguridad
+    X-Frame-Options = "DENY"
+    X-XSS-Protection = "1; mode=block"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    
+    # Rendimiento
+    Cache-Control = "public, max-age=31536000"
+
+# Headers específicos para archivos CSS y JS
+[[headers]]
+  for = "/css/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/js/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# Headers específicos para imágenes
+[[headers]]
+  for = "/imagenes/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# Headers específicos para HTML (sin caché para desarrollo)
+[[headers]]
+  for = "/*.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+# Configuración de formularios (para futuras implementaciones)
+[build.processing]
+  skip_processing = false
+
+[build.processing.css]
+  bundle = false
+  minify = true
+
+[build.processing.js]
+  bundle = false
+  minify = true
+
+# Configuración de funciones serverless (para futuro uso)
+[functions]
+  directory = "netlify/functions"
+
+# Configuración de contexto para diferentes ramas/entornos
+[context.production]
+  publish = "."
+  command = "echo 'Construcción de producción TailorTech completada'"
+
+[context.deploy-preview]
+  publish = "."
+  command = "echo 'Vista previa TailorTech lista'"
+
+[context.branch-deploy]
+  publish = "."
+  command = "echo 'Despliegue de rama TailorTech completado'"

@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - TailorTech | Hablemos de Tu Proyecto</title>
+    <meta name="description" content="Ponte en contacto con TailorTech. Llámanos, envía un mensaje o chatea con nuestro asistente inteligente para discutir tu proyecto de desarrollo tecnológico.">
+    
+    <!-- Fuentes de Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Estilos -->
+    <link rel="stylesheet" href="css/estilos-principales.css">
+    <link rel="stylesheet" href="css/animaciones.css">
+    <link rel="stylesheet" href="css/contacto.css">
+</head>
+<body>
+    <!-- Fondo animado con gradientes -->
+    <div class="fondo-gradiente"></div>
+    
+    <!-- Navegación flotante -->
+    <nav class="navegacion-principal">
+        <div class="contenedor-navegacion">
+            <div class="logo">
+                <h1 class="titulo-logo">TailorTech</h1>
+                <span class="subtitulo-logo">Soluciones a Medida</span>
+            </div>
+            <div class="enlaces-navegacion">
+                <a href="inicio.html" class="enlace-nav">Inicio</a>
+                <a href="servicios.html" class="enlace-nav">Servicios</a>
+                <a href="#contacto" class="enlace-nav activo">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero de Contacto -->
+    <section class="seccion-hero-contacto">
+        <div class="contenedor-principal">
+            <div class="contenido-hero">
+                <h1 class="titulo-principal animacion-entrada">
+                    Hablemos de Tu <span class="texto-acento">Proyecto</span>
+                </h1>
+                <p class="descripcion-hero animacion-entrada-delay-1">
+                    ¿Listo para transformar tu negocio con tecnología personalizada? Ponte en contacto con nosotros 
+                    de la manera que prefieras. Nuestro equipo está aquí para entender tus necesidades y diseñar 
+                    la solución perfecta para ti.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Métodos de Contacto -->
+    <section id="contacto" class="seccion-metodos-contacto">
+        <div class="contenedor-principal">
+            
+            <!-- Selector de Método de Contacto -->
+            <div class="selector-metodos animacion-entrada-delay-2">
+                <div class="tabs-contacto">
+                    <button class="tab-contacto activo" data-tab="telefono">
+                        <div class="icono-tab">📞</div>
+                        <span>Llamada Directa</span>
+                    </button>
+                    <button class="tab-contacto" data-tab="formulario">
+                        <div class="icono-tab">📝</div>
+                        <span>Enviar Mensaje</span>
+                    </button>
+                    <button class="tab-contacto" data-tab="chatbot">
+                        <div class="icono-tab">🤖</div>
+                        <span>Chat Inteligente</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Contenido de Métodos -->
+            <div class="contenido-metodos">
+                
+                <!-- Método 1: Llamada Telefónica -->
+                <div id="metodo-telefono" class="metodo-contacto activo animacion-entrada-delay-3">
+                    <div class="tarjeta-cristal tarjeta-telefono">
+                        <div class="cabecera-metodo">
+                            <div class="icono-metodo-grande">
+                                <div class="circulo-icono telefono">
+                                    <span class="emoji-icono">📞</span>
+                                </div>
+                            </div>
+                            <div class="info-metodo">
+                                <h2 class="titulo-metodo">Llamada Directa</h2>
+                                <p class="descripcion-metodo">
+                                    Habla directamente con nuestros especialistas. Disponible de lunes a viernes, 
+                                    9:00 AM - 6:00 PM (hora local).
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div class="contenido-telefono">
+                            <div class="numero-principal">
+                                <div class="numero-display">
+                                    <span class="prefijo">+1</span>
+                                    <span class="numero">(555) 123-4567</span>
+                                </div>
+                                <button class="boton-llamar" onclick="window.open('tel:+15551234567')">
+                                    <span class="icono-llamada">📞</span>
+                                    Llamar Ahora
+                                </button>
+                            </div>
+                            
+                            <div class="horarios-atencion">
+                                <h4 class="titulo-horarios">Horarios de Atención:</h4>
+                                <div class="lista-horarios">
+                                    <div class="horario-item">
+                                        <span class="dia">Lunes - Viernes</span>
+                                        <span class="hora">9:00 AM - 6:00 PM</span>
+                                    </div>
+                                    <div class="horario-item">
+                                        <span class="dia">Sábados</span>
+                                        <span class="hora">10:00 AM - 2:00 PM</span>
+                                    </div>
+                                    <div class="horario-item deshabilitado">
+                                        <span class="dia">Domingos</span>
+                                        <span class="hora">Cerrado</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="consejos-llamada">
+                                <h4 class="titulo-consejos">💡 Para una mejor atención:</h4>
+                                <ul class="lista-consejos">
+                                    <li>Ten una descripción breve de tu proyecto</li>
+                                    <li>Menciona tu presupuesto aproximado</li>
+                                    <li>Indica tus tiempos esperados</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Método 2: Formulario de Contacto -->
+                <div id="metodo-formulario" class="metodo-contacto animacion-entrada-delay-3">
+                    <div class="tarjeta-cristal tarjeta-formulario">
+                        <div class="cabecera-metodo">
+                            <div class="icono-metodo-grande">
+                                <div class="circulo-icono formulario">
+                                    <span class="emoji-icono">📝</span>
+                                </div>
+                            </div>
+                            <div class="info-metodo">
+                                <h2 class="titulo-metodo">Enviar Mensaje</h2>
+                                <p class="descripcion-metodo">
+                                    Describe tu proyecto en detalle. Te responderemos en menos de 24 horas con 
+                                    una propuesta inicial personalizada.
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <form id="formulario-contacto" class="formulario-principal">
+                            <div class="grid-campos">
+                                <div class="grupo-campo">
+                                    <label for="nombre" class="etiqueta-campo">Nombre Completo *</label>
+                                    <input type="text" id="nombre" name="nombre" required 
+                                           class="campo-entrada" placeholder="Ej: Juan Pérez">
+                                </div>
+                                
+                                <div class="grupo-campo">
+                                    <label for="empresa" class="etiqueta-campo">Empresa</label>
+                                    <input type="text" id="empresa" name="empresa" 
+                                           class="campo-entrada" placeholder="Ej: Mi Startup SAS">
+                                </div>
+                                
+                                <div class="grupo-campo">
+                                    <label for="email" class="etiqueta-campo">Email *</label>
+                                    <input type="email" id="email" name="email" required 
+                                           class="campo-entrada" placeholder="correo@ejemplo.com">
+                                </div>
+                                
+                                <div class="grupo-campo">
+                                    <label for="telefono" class="etiqueta-campo">Teléfono</label>
+                                    <input type="tel" id="telefono" name="telefono" 
+                                           class="campo-entrada" placeholder="+1 (555) 123-4567">
+                                </div>
+                            </div>
+                            
+                            <div class="grupo-campo campo-completo">
+                                <label for="proyecto" class="etiqueta-campo">Tipo de Proyecto *</label>
+                                <select id="proyecto" name="proyecto" required class="campo-select">
+                                    <option value="">Selecciona el tipo de proyecto</option>
+                                    <option value="desarrollo-web">Desarrollo de Aplicación Web</option>
+                                    <option value="desarrollo-movil">Aplicación Móvil</option>
+                                    <option value="automatizacion">Automatización de Procesos</option>
+                                    <option value="optimizacion">Optimización de Sistemas</option>
+                                    <option value="consultoria">Consultoría Tecnológica</option>
+                                    <option value="integracion">Integración de Sistemas</option>
+                                    <option value="otro">Otro (especificar en mensaje)</option>
+                                </select>
+                            </div>
+                            
+                            <div class="grupo-campo campo-completo">
+                                <label for="presupuesto" class="etiqueta-campo">Presupuesto Aproximado</label>
+                                <select id="presupuesto" name="presupuesto" class="campo-select">
+                                    <option value="">Selecciona tu rango de presupuesto</option>
+                                    <option value="5k-10k">$5,000 - $10,000 USD</option>
+                                    <option value="10k-25k">$10,000 - $25,000 USD</option>
+                                    <option value="25k-50k">$25,000 - $50,000 USD</option>
+                                    <option value="50k-100k">$50,000 - $100,000 USD</option>
+                                    <option value="100k+">Más de $100,000 USD</option>
+                                    <option value="por-definir">Por definir</option>
+                                </select>
+                            </div>
+                            
+                            <div class="grupo-campo campo-completo">
+                                <label for="mensaje" class="etiqueta-campo">Describe tu Proyecto *</label>
+                                <textarea id="mensaje" name="mensaje" required 
+                                          class="campo-textarea" rows="6" 
+                                          placeholder="Cuéntanos sobre tu proyecto: ¿Qué necesitas? ¿Cuáles son tus objetivos? ¿Qué problemas específicos quieres resolver?..."></textarea>
+                                <div class="contador-caracteres">
+                                    <span class="caracteres-actuales">0</span> / 1000 caracteres
+                                </div>
+                            </div>
+                            
+                            <div class="grupo-campo campo-completo">
+                                <label for="timeline" class="etiqueta-campo">Tiempo Esperado del Proyecto</label>
+                                <select id="timeline" name="timeline" class="campo-select">
+                                    <option value="">¿Cuándo necesitas el proyecto?</option>
+                                    <option value="urgente">Urgente (menos de 1 mes)</option>
+                                    <option value="1-3-meses">1-3 meses</option>
+                                    <option value="3-6-meses">3-6 meses</option>
+                                    <option value="6-12-meses">6-12 meses</option>
+                                    <option value="flexible">Timeline flexible</option>
+                                </select>
+                            </div>
+                            
+                            <div class="grupo-acciones">
+                                <button type="submit" class="boton-principal boton-enviar">
+                                    <span class="texto-boton">Enviar Mensaje</span>
+                                    <span class="icono-envio">📤</span>
+                                </button>
+                                <button type="reset" class="boton-secundario boton-limpiar">
+                                    Limpiar Formulario
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Método 3: Chatbot Inteligente -->
+                <div id="metodo-chatbot" class="metodo-contacto animacion-entrada-delay-3">
+                    <div class="tarjeta-cristal tarjeta-chatbot">
+                        <div class="cabecera-metodo">
+                            <div class="icono-metodo-grande">
+                                <div class="circulo-icono chatbot">
+                                    <span class="emoji-icono">🤖</span>
+                                </div>
+                            </div>
+                            <div class="info-metodo">
+                                <h2 class="titulo-metodo">Chat Inteligente</h2>
+                                <p class="descripcion-metodo">
+                                    Conversa con nuestro asistente AI especializado en proyectos tecnológicos. 
+                                    En una charla natural de 5-10 minutos, te ayudará a definir tu proyecto.
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <!-- Interfaz del Chatbot -->
+                        <div class="contenedor-chat" id="contenedor-chat">
+                            <div class="chat-estado" id="chat-estado">
+                                <div class="estado-inicial">
+                                    <div class="avatar-bot">
+                                        <div class="avatar-imagen">🤖</div>
+                                        <div class="indicador-online"></div>
+                                    </div>
+                                    <div class="mensaje-bienvenida">
+                                        <h3>¡Hola! Soy el Asistente de TailorTech</h3>
+                                        <p>Estoy aquí para conocer tu proyecto y ayudarte a definir exactamente lo que necesitas. 
+                                        Conversemos de manera natural sobre:</p>
+                                        <ul class="lista-temas">
+                                            <li>🎯 Tus objetivos y necesidades</li>
+                                            <li>💼 Tu negocio y contexto</li>
+                                            <li>⚡ Desafíos técnicos específicos</li>
+                                            <li>📊 Presupuesto y tiempos</li>
+                                            <li>🔧 Soluciones recomendadas</li>
+                                        </ul>
+                                        <button class="boton-iniciar-chat" id="iniciar-chat">
+                                            Comenzar Conversación
+                                            <span class="icono-chat">💬</span>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Área de Mensajes del Chat -->
+                            <div class="chat-mensajes" id="chat-mensajes" style="display: none;">
+                                <div class="mensajes-contenedor" id="mensajes-contenedor">
+                                    <!-- Los mensajes se insertarán dinámicamente aquí -->
+                                </div>
+                            </div>
+                            
+                            <!-- Área de Input del Chat -->
+                            <div class="chat-input" id="chat-input" style="display: none;">
+                                <div class="input-contenedor">
+                                    <textarea id="mensaje-usuario" 
+                                              placeholder="Escribe tu mensaje aquí..." 
+                                              rows="2" 
+                                              class="campo-chat"></textarea>
+                                    <div class="acciones-chat">
+                                        <button class="boton-enviar-mensaje" id="enviar-mensaje">
+                                            <span class="icono-enviar">📤</span>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="info-chat">
+                                    <span class="estado-typing" id="estado-typing" style="display: none;">
+                                        El asistente está escribiendo... <span class="dots">...</span>
+                                    </span>
+                                    <div class="progreso-conversacion">
+                                        <span class="contador-mensajes">Mensajes: <span id="contador-mensajes">0</span></span>
+                                        <span class="tiempo-conversacion">Tiempo: <span id="tiempo-conversacion">0:00</span></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Información Adicional -->
+    <section class="seccion-info-adicional">
+        <div class="contenedor-principal">
+            <div class="grid-info">
+                <div class="tarjeta-info animacion-entrada-delay-4">
+                    <div class="icono-info">⏰</div>
+                    <h3 class="titulo-info">Tiempo de Respuesta</h3>
+                    <p class="descripcion-info">
+                        Te responderemos en menos de 24 horas con una propuesta inicial 
+                        y próximos pasos para tu proyecto.
+                    </p>
+                </div>
+                
+                <div class="tarjeta-info animacion-entrada-delay-5">
+                    <div class="icono-info">🔒</div>
+                    <h3 class="titulo-info">Confidencialidad</h3>
+                    <p class="descripcion-info">
+                        Toda la información que compartas está protegida por acuerdos de 
+                        confidencialidad y buenas prácticas de seguridad.
+                    </p>
+                </div>
+                
+                <div class="tarjeta-info animacion-entrada-delay-6">
+                    <div class="icono-info">🎯</div>
+                    <h3 class="titulo-info">Consulta Gratuita</h3>
+                    <p class="descripcion-info">
+                        Ofrecemos una sesión gratuita de análisis de necesidades para 
+                        definir la mejor estrategia tecnológica para tu proyecto.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="pie-pagina">
+        <div class="contenedor-principal">
+            <div class="contenido-footer">
+                <div class="info-empresa">
+                    <h3 class="titulo-footer">TailorTech</h3>
+                    <p class="descripcion-footer">
+                        Soluciones tecnológicas diseñadas específicamente para cada cliente.
+                    </p>
+                </div>
+                <div class="enlaces-footer">
+                    <div class="grupo-enlaces">
+                        <h4 class="titulo-grupo">Páginas</h4>
+                        <a href="inicio.html" class="enlace-footer">Inicio</a>
+                        <a href="servicios.html" class="enlace-footer">Servicios</a>
+                        <a href="contacto.html" class="enlace-footer">Contacto</a>
+                    </div>
+                    <div class="grupo-enlaces">
+                        <h4 class="titulo-grupo">Contacto</h4>
+                        <span class="info-contacto">info@tailortech.com</span>
+                        <span class="info-contacto">+1 (555) 123-4567</span>
+                    </div>
+                </div>
+            </div>
+            <div class="separador-footer"></div>
+            <div class="derechos-autor">
+                <p>&copy; 2024 TailorTech. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/principal.js"></script>
+    <script src="js/componentes.js"></script>
+    <script src="js/contacto.js"></script>
+    <script src="js/chatbot.js"></script>
+</body>
+</html>
