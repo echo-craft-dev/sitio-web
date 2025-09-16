@@ -99,9 +99,9 @@ class GestorContacto {
         this.metodoActivo = nuevoMetodo;
         
         // Notificación de cambio
-        if (window.TailorTech && window.TailorTech.notificaciones) {
+        if (window.EchoCraft && window.EchoCraft.notificaciones) {
             const nombreMetodo = this.obtenerNombreMetodo(nuevoMetodo);
-            window.TailorTech.notificaciones.mostrar(
+            window.EchoCraft.notificaciones.mostrar(
                 `Método de contacto cambiado a: ${nombreMetodo}`,
                 'info',
                 3000
@@ -403,8 +403,8 @@ class GestorContacto {
         });
         
         if (!formularioCompleteValido) {
-            if (window.TailorTech && window.TailorTech.notificaciones) {
-                window.TailorTech.notificaciones.mostrar(
+            if (window.EchoCraft && window.EchoCraft.notificaciones) {
+                window.EchoCraft.notificaciones.mostrar(
                     'Por favor, corrige los errores en el formulario',
                     'error'
                 );
@@ -504,8 +504,8 @@ class GestorContacto {
     
     // Mostrar mensaje de éxito
     mostrarExito() {
-        if (window.TailorTech && window.TailorTech.notificaciones) {
-            window.TailorTech.notificaciones.mostrar(
+        if (window.EchoCraft && window.EchoCraft.notificaciones) {
+            window.EchoCraft.notificaciones.mostrar(
                 '¡Mensaje enviado correctamente! Te responderemos en menos de 24 horas.',
                 'exito',
                 8000
@@ -513,8 +513,8 @@ class GestorContacto {
         }
         
         // Mostrar modal de confirmación si está disponible
-        if (window.TailorTech && window.TailorTech.modal) {
-            window.TailorTech.modal.abrir({
+        if (window.EchoCraft && window.EchoCraft.modal) {
+            window.EchoCraft.modal.abrir({
                 titulo: '¡Mensaje Enviado!',
                 contenido: `
                     <div style="text-align: center; padding: 20px;">
@@ -542,8 +542,8 @@ class GestorContacto {
     
     // Mostrar mensaje de error
     mostrarError() {
-        if (window.TailorTech && window.TailorTech.notificaciones) {
-            window.TailorTech.notificaciones.mostrar(
+        if (window.EchoCraft && window.EchoCraft.notificaciones) {
+            window.EchoCraft.notificaciones.mostrar(
                 'Hubo un error al enviar el mensaje. Por favor, intenta de nuevo o llámanos directamente.',
                 'error',
                 6000
@@ -597,8 +597,8 @@ class GestorContacto {
     
     function inicializarGestorContacto() {
         // Crear instancia global
-        window.TailorTech = window.TailorTech || {};
-        window.TailorTech.gestorContacto = new GestorContacto();
+        window.EchoCraft = window.EchoCraft || {};
+        window.EchoCraft.gestorContacto = new GestorContacto();
         
         console.log('✅ Gestor de Contacto inicializado');
     }

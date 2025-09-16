@@ -1,5 +1,5 @@
 /* ===================================
-   CHATBOT INTELIGENTE TAILORTECH
+   CHATBOT INTELIGENTE ECHOCRAFT
    Sistema de conversación con Claude Sonnet 4
    =================================== */
 
@@ -33,7 +33,7 @@ const ConfiguracionChatbot = {
 };
 
 // Prompt del Sistema para Claude
-const PROMPT_SISTEMA = `Eres un especialista en consultoría tecnológica de TailorTech, una empresa que crea soluciones de software personalizadas, automatización de procesos y optimización de sistemas.
+const PROMPT_SISTEMA = `Eres un especialista en consultoría tecnológica de EchoCraft, una empresa que crea soluciones de software personalizadas, automatización de procesos y optimización de sistemas.
 
 Tu objetivo es mantener una conversación natural y amigable de 5-10 minutos con un cliente potencial para recopilar la información necesaria para entender su proyecto. Debes obtener la siguiente información de manera conversacional:
 
@@ -49,12 +49,12 @@ PERSONALIDAD Y ESTILO:
 - Conversacional y amigable, pero profesional
 - Haz preguntas de seguimiento inteligentes
 - Muestra interés genuino en su negocio
-- Explica cómo TailorTech puede ayudar
+- Explica cómo EchoCraft puede ayudar
 - Usa un tono consultivo, no de ventas agresivas
 - En español, adaptándote al nivel técnico del cliente
 
 ESTRATEGIA DE CONVERSACIÓN:
-1. Saluda y presenta TailorTech brevemente
+1. Saluda y presenta EchoCraft brevemente
 2. Pregunta sobre su negocio y desafíos actuales
 3. Profundiza en sus necesidades tecnológicas específicas
 4. Discute objetivos y resultados esperados
@@ -64,7 +64,7 @@ ESTRATEGIA DE CONVERSACIÓN:
 Mantén la conversación fluida y natural. No hagas un interrogatorio. Cada respuesta debe incluir una pregunta o invitación a continuar la conversación.`;
 
 // Clase principal del Chatbot
-class ChatbotTailorTech {
+class ChatbotEchoCraft {
     constructor() {
         // Estado del chat
         this.conversacionActiva = false;
@@ -92,7 +92,7 @@ class ChatbotTailorTech {
     
     // Inicializar el chatbot
     inicializar() {
-        console.log('🤖 Inicializando Chatbot TailorTech...');
+        console.log('🤖 Inicializando Chatbot EchoCraft...');
         
         // Obtener referencias del DOM
         this.obtenerReferenciasDOM();
@@ -192,7 +192,7 @@ class ChatbotTailorTech {
         
         // Mensaje de bienvenida del bot
         await this.enviarMensajeBot(
-            "¡Hola! Soy el asistente de TailorTech 😊\n\n" +
+            "¡Hola! Soy el asistente de EchoCraft 😊\n\n" +
             "Me encanta conocer a nuevos clientes y entender cómo podemos ayudarles con sus proyectos tecnológicos. " +
             "Conversemos de manera natural sobre tu negocio y tus necesidades.\n\n" +
             "Para empezar, ¿podrías contarme un poco sobre ti y tu empresa?"
@@ -320,7 +320,7 @@ class ChatbotTailorTech {
             } else {
                 return `Perfecto, ${this.extraerNombre(mensajeUsuario) || 'gracias por compartir eso'}. ` +
                        "Ahora, ¿podrías contarme más sobre los desafíos tecnológicos específicos que te gustaría resolver? " +
-                       "En TailorTech nos especializamos en desarrollo personalizado, automatización y optimización de sistemas.";
+                       "En EchoCraft nos especializamos en desarrollo personalizado, automatización y optimización de sistemas.";
             }
         } else if (numMensajes <= 5) {
             // Medio - profundizar en necesidades técnicas
@@ -340,7 +340,7 @@ class ChatbotTailorTech {
         } else {
             // Final - cerrar información y próximos pasos
             return "Perfecto, con toda esta información ya tengo una idea muy clara de tu proyecto. " +
-                   "Me parece un reto muy interesante y definitivamente es algo en lo que TailorTech puede ayudarte. " +
+                   "Me parece un reto muy interesante y definitivamente es algo en lo que EchoCraft puede ayudarte. " +
                    "¿Te parece si coordinamos una llamada más detallada? " +
                    "¿Podrías confirmarme tu email y un número donde pueda contactarte?";
         }
@@ -603,12 +603,12 @@ class ChatbotTailorTech {
 (() => {
     // Verificar si estamos en la página de contacto
     if (document.getElementById('contenedor-chat')) {
-        console.log('🤖 Inicializando Chatbot TailorTech...');
+        console.log('🤖 Inicializando Chatbot EchoCraft...');
         
         // Crear instancia global del chatbot
-        window.TailorTech = window.TailorTech || {};
-        window.TailorTech.chatbot = new ChatbotTailorTech();
+        window.EchoCraft = window.EchoCraft || {};
+        window.EchoCraft.chatbot = new ChatbotEchoCraft();
         
-        console.log('✅ Chatbot TailorTech inicializado');
+        console.log('✅ Chatbot EchoCraft inicializado');
     }
 })();

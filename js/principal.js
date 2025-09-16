@@ -1,5 +1,5 @@
 /* ===================================
-   JAVASCRIPT PRINCIPAL TAILORTECH
+   JAVASCRIPT PRINCIPAL ECHOCRAFT
    Interacciones y funcionalidad principal
    =================================== */
 
@@ -31,7 +31,7 @@ class InicializadorSitio {
     inicializar() {
         if (this.estaInicializado) return;
         
-        console.log('🚀 Inicializando TailorTech...');
+        console.log('🚀 Inicializando EchoCraft...');
         
         // Configurar eventos principales
         this.configurarEventos();
@@ -54,7 +54,7 @@ class InicializadorSitio {
         // Marcar como inicializado
         this.estaInicializado = true;
         
-        console.log('✅ TailorTech inicializado correctamente');
+        console.log('✅ EchoCraft inicializado correctamente');
     }
 
     // Configurar eventos del DOM
@@ -483,13 +483,13 @@ const UtilidadesSitio = {
 
 // Inicialización global cuando el script se carga
 (() => {
-    console.log('🌟 Cargando TailorTech JavaScript...');
+    console.log('🌟 Cargando EchoCraft JavaScript...');
     
     // Crear instancia del inicializador
     const sitio = new InicializadorSitio();
     
     // Hacer disponible globalmente para debugging
-    window.TailorTech = {
+    window.EchoCraft = {
         sitio: sitio,
         config: ConfiguracionSitio,
         utils: UtilidadesSitio
@@ -498,5 +498,5 @@ const UtilidadesSitio = {
     // Inicializar el sitio
     sitio.inicializar();
     
-    console.log('🚀 TailorTech JavaScript cargado exitosamente');
+    console.log('🚀 EchoCraft JavaScript cargado exitosamente');
 })();

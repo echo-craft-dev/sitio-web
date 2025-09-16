@@ -1,17 +1,17 @@
-# 🚀 Sitio Web TailorTech - Documentación de Despliegue
+# 🚀 Sitio Web EchoCraft - Documentación de Despliegue
 
 ## Información del Proyecto
 
-**Sitio Web**: https://tailortech-sitio-web.netlify.app/  
-**Repositorio**: https://github.com/tt-tailortech/sitio-web  
-**Empresa**: TailorTech - Soluciones Tecnológicas Personalizadas
+**Sitio Web**: https://echocraft-sitio-web.netlify.app/
+**Repositorio**: https://github.com/echo-craft-dev/sitio-web
+**Empresa**: EchoCraft - Soluciones Tecnológicas Innovadoras
 
 ---
 
 ## 📋 Estructura del Proyecto
 
 ```
-sitio-tailortech/
+sitio-echocraft/
 ├── inicio.html                    # Página principal con hero y servicios destacados
 ├── servicios.html                 # Página detallada de todos los servicios
 ├── css/
@@ -44,7 +44,7 @@ export NETLIFY_AUTH_TOKEN="nfp_Fuwp3UMHFqWPc8frSF4BZX6aRKuUhPcKd5cb"
 curl -X POST \
 -H "Authorization: Bearer $NETLIFY_AUTH_TOKEN" \
 -H "Content-Type: application/json" \
--d '{"name": "tailortech-sitio-web"}' \
+-d '{"name": "echocraft-sitio-web"}' \
 https://api.netlify.com/api/v1/sites
 ```
 
@@ -75,8 +75,8 @@ curl -H "Authorization: Bearer $NETLIFY_AUTH_TOKEN" \
 - **Site ID**: `a9fd873f-892f-49cb-8787-d1224be2220c`
 - **Deploy ID**: `68b6754b92ff1cbc2fb32dee`
 - **Estado**: `ready` ✅
-- **URL Principal**: https://tailortech-sitio-web.netlify.app/
-- **Admin URL**: https://app.netlify.com/projects/tailortech-sitio-web
+- **URL Principal**: https://echocraft-sitio-web.netlify.app/
+- **Admin URL**: https://app.netlify.com/projects/echocraft-sitio-web
 
 ### Método 2: Despliegue via Drag & Drop (Alternativo)
 
@@ -93,7 +93,7 @@ Una vez el repositorio esté configurado en GitHub:
    - Ir a https://app.netlify.com/
    - Clic en "New site from Git"
    - Seleccionar GitHub y autorizar
-   - Elegir repositorio `tt-tailortech/sitio-web`
+   - Elegir repositorio `echo-craft-dev/sitio-web`
 
 2. **Configurar Build Settings**:
    - Build command: `echo "Sitio estático listo"`
@@ -165,7 +165,7 @@ NETLIFY_SITE_ID="a9fd873f-892f-49cb-8787-d1224be2220c"
 ### Despliegue Local
 ```bash
 # Servidor local simple (requiere Python)
-cd sitio-tailortech
+cd sitio-echocraft
 python3 -m http.server 8000
 # Acceder a: http://localhost:8000/inicio.html
 ```
@@ -190,7 +190,7 @@ DEPLOY_RESPONSE=$(curl -s -X POST \
 
 DEPLOY_ID=$(echo $DEPLOY_RESPONSE | grep -o '"id":"[^"]*' | cut -d'"' -f4)
 echo "✅ Deploy ID: $DEPLOY_ID"
-echo "🌐 Sitio: https://tailortech-sitio-web.netlify.app/"
+echo "🌐 Sitio: https://echocraft-sitio-web.netlify.app/"
 
 rm deploy.zip
 echo "🧹 Archivos temporales eliminados"
@@ -201,14 +201,14 @@ echo "🧹 Archivos temporales eliminados"
 ## 🔐 Información de Acceso
 
 ### Netlify
-- **Dashboard**: https://app.netlify.com/projects/tailortech-sitio-web
+- **Dashboard**: https://app.netlify.com/projects/echocraft-sitio-web
 - **Token**: `nfp_Fuwp3UMHFqWPc8frSF4BZX6aRKuUhPcKd5cb`
-- **Team**: Tailor_team
+- **Team**: EchoCraft_team
 
 ### GitHub
-- **Repositorio**: https://github.com/tt-tailortech/sitio-web
+- **Repositorio**: https://github.com/echo-craft-dev/sitio-web
 - **Token**: `[TOKEN_REMOVED_FOR_SECURITY]`
-- **Organización**: tt-tailortech
+- **Organización**: echo-craft-dev
 
 ---
 
@@ -232,7 +232,7 @@ echo "🧹 Archivos temporales eliminados"
 
 ### Contacto de Soporte
 - **Desarrollador**: Claude (Anthropic)
-- **Proyecto**: TailorTech Sitio Web
+- **Proyecto**: EchoCraft Sitio Web
 - **Fecha de Creación**: Septiembre 2025
 
 ---
@@ -250,4 +250,4 @@ echo "🧹 Archivos temporales eliminados"
 ---
 
 *Última actualización: Septiembre 2025*  
-*Sitio Web: https://tailortech-sitio-web.netlify.app/*
+*Sitio Web: https://echocraft-sitio-web.netlify.app/*

@@ -1,4 +1,4 @@
-# Configuración de Netlify para TailorTech
+# Configuración de Netlify para EchoCraft
 # Archivo de configuración para el despliegue del sitio web
 
 [build]
@@ -6,7 +6,7 @@
   publish = "."
   
   # Comando de construcción (no necesario para sitios HTML estáticos)
-  command = "echo 'Sitio TailorTech listo para desplegar'"
+  command = "echo 'Sitio EchoCraft listo para desplegar'"
 
 [build.environment]
   # Variables de entorno para el proceso de construcción
@@ -86,12 +86,12 @@
 # Configuración de contexto para diferentes ramas/entornos
 [context.production]
   publish = "."
-  command = "echo 'Construcción de producción TailorTech completada'"
+  command = "echo 'Construcción de producción EchoCraft completada'"
 
 [context.deploy-preview]
   publish = "."
-  command = "echo 'Vista previa TailorTech lista'"
+  command = "echo 'Vista previa EchoCraft lista'"
 
 [context.branch-deploy]
   publish = "."
-  command = "echo 'Despliegue de rama TailorTech completado'"
+  command = "echo 'Despliegue de rama EchoCraft completado'"

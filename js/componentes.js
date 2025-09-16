@@ -1,5 +1,5 @@
 /* ===================================
-   COMPONENTES REUTILIZABLES TAILORTECH
+   COMPONENTES REUTILIZABLES ECHOCRAFT
    Funcionalidad modular y componentes UI
    =================================== */
 
@@ -517,7 +517,7 @@ class FormularioContacto {
         });
         
         if (!formularioValido) {
-            window.TailorTech.notificaciones.mostrar(
+            window.EchoCraft.notificaciones.mostrar(
                 'Por favor, corrija los errores en el formulario',
                 'error'
             );
@@ -546,7 +546,7 @@ class FormularioContacto {
             botonEnviar.classList.remove('cargando-pulso');
             
             // Mostrar mensaje de éxito
-            window.TailorTech.notificaciones.mostrar(
+            window.EchoCraft.notificaciones.mostrar(
                 '¡Mensaje enviado correctamente! Nos pondremos en contacto pronto.',
                 'exito',
                 8000
@@ -613,7 +613,7 @@ class CargadorImagenesLazy {
 
 // Instancias globales de componentes
 (() => {
-    console.log('🧩 Inicializando componentes TailorTech...');
+    console.log('🧩 Inicializando componentes EchoCraft...');
     
     // Crear instancias globales
     const notificaciones = new NotificacionToast();
@@ -624,14 +624,14 @@ class CargadorImagenesLazy {
     const formularioContacto = new FormularioContacto('#formulario-contacto');
     
     // Hacer componentes disponibles globalmente
-    if (!window.TailorTech) {
-        window.TailorTech = {};
+    if (!window.EchoCraft) {
+        window.EchoCraft = {};
     }
     
-    window.TailorTech.notificaciones = notificaciones;
-    window.TailorTech.modal = modal;
-    window.TailorTech.cargadorImagenes = cargadorImagenes;
-    window.TailorTech.formularioContacto = formularioContacto;
+    window.EchoCraft.notificaciones = notificaciones;
+    window.EchoCraft.modal = modal;
+    window.EchoCraft.cargadorImagenes = cargadorImagenes;
+    window.EchoCraft.formularioContacto = formularioContacto;
     
-    console.log('✅ Componentes TailorTech inicializados');
+    console.log('✅ Componentes EchoCraft inicializados');
 })();
